@@ -13,7 +13,13 @@
 
 ## 使用方法
 
-先读契约，再按 core、data、gameplay、pet 和 ui 理解脚本。接入 Cocos Creator 3.8.8 工程时，需要补齐场景、预制体、美术和对应资源绑定；当前根目录没有可用的 npm run check。
+我建议先读[玩法与数据契约](docs/CONTRACT.md)，再顺着一次闯关看脚本：
+
+1. 从 [LevelManager.ts](assets/scripts/core/LevelManager.ts) 看关卡如何组织。
+2. 以拼写关为例，打开 [SpellLevel.ts](assets/scripts/gameplay/SpellLevel.ts)，对照[资源配置](assets/resources/)看一道题需要哪些数据。
+3. 想看宠物养成部分，接着读 [PetSystem.ts](assets/scripts/pet/PetSystem.ts)。
+
+要在 Cocos Creator 3.8.8 里运行，还需要补齐场景、预制体、美术资源和组件绑定。历史工具的用法见[工具目录说明](tooling/README.md)。
 
 ## 当前状态
 
